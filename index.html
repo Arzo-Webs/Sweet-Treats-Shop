@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Treats Shop</title>
+  <meta name="description" content="Sweet Treats Shop – A bite of happiness in every slice! Explore our delightful cakes, pies, and desserts. Add your favorites to the cart and enjoy tasty treats delivered to you.">
+<meta name="author" content="Arzo Sharifi">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- First page -->
+  <section class="FirstPage" id="FirstPage">
+    <div class="text-box">
+      <h1>Sweet Treats Shop</h1>
+      <p>A bite of happiness in every slice.</p>
+      <div class="buttons">
+        <button id="orderPage">Start Shopping</button>
+        <button id="MyOrders">View My Orders</button>
+      </div>
+    </div>
+
+    <div class="image-box">
+      <img src="firstpage.png" alt="cake picture" >
+    </div>
+  </section>
+
+  <!-- Shopping page -->
+<section class="mainPage" style="display: none;">
+  <h2>The perfect sweets for any celebration </h2>
+  <div class="Products"></div> 
+  <button class="show-orders">See My Orders</button> <!-- class instead of ID -->
+</section>
+
+
+  <!-- Orders and my Cart page -->
+  <section class="Orders" style="display: none;">
+    <h2>Your Cart</h2>
+    <button class="show-orders" id="goToShop">Go to Shop</button>
+    <div class="shopping-list">
+      <div class="myCart"></div>
+      <button id="clear-cart">Clear All</button>
+    </div>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
